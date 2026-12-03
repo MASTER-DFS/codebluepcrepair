@@ -11,7 +11,7 @@ To edit: change the page's HTML, commit, and push. GitHub Pages republishes auto
 ## Do not delete
 
 - `google8e0f02fa1f3bdc92.html` verifies the site in Google Search Console.
-- `logo.png` is the logo Google reads from the structured data in `<head>`, even though the page itself shows `logo-glow.png`.
+- `logo.png` is the logo Google reads from the structured data in `<head>`, (the header also shows it; the footer uses `logo-white.png` and the 404 page `logo-glow.png`).
 - `CNAME` and `.nojekyll` are needed by GitHub Pages.
 - `fonts/` holds the self-hosted fonts, and `fonts/OFL.txt` is their license.
 
